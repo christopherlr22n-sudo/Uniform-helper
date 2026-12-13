@@ -13,7 +13,7 @@ const appState = {
 // Populate Rank Dropdown from specs.js
 function initRankSelect() {
   const select = document.getElementById('rankSelect');
-  NJROTC_SPECS.ranks.forEach(r => {
+  UNIFORM_SPECS.ranks.forEach(r => {
     const opt = document.createElement('option');
     opt.value = r.code;
     opt.textContent = r.title;
@@ -23,7 +23,7 @@ function initRankSelect() {
 }
 
 function resetAnchors() {
-  const mode = NJROTC_SPECS.items[appState.type].mode;
+  const mode = UNIFORM_SPECS.items[appState.type].mode;
   if (mode === 'collar') {
     appState.anchors = [
       { x: 0.50, y: 0.68, label: 'TIP' },
@@ -39,7 +39,7 @@ function resetAnchors() {
 }
 
 function updateInstructions() {
-  const spec = NJROTC_SPECS.items[appState.type];
+  const spec = UNIFORM_SPECS.items[appState.type];
   document.getElementById('sidePill').textContent = spec.side;
   document.getElementById('instructionText').innerHTML = spec.text;
 }
@@ -113,8 +113,8 @@ function renderOverlay() {
   const h = canvas.height = canvas.clientHeight;
   ctx.clearRect(0, 0, w, h);
 
-  const dim = NJROTC_SPECS.dimensions;
-  const mode = NJROTC_SPECS.items[appState.type].mode;
+  const dim = UNIFORM_SPECS.dimensions;
+  const mode = UNIFORM_SPECS.items[appState.type].mode;
   const glowColor = CameraManager.moving ? '#f5b700' : '#00f5d4';
 
   if (mode === 'collar') {
@@ -170,7 +170,7 @@ function renderOverlay() {
       ctx.fillStyle = '#fff';
       ctx.font = 'bold 12px sans-serif';
       ctx.textAlign = 'center';
-      ctx.fillText('NJROTC', 0, 4);
+      ctx.fillText('J-BAR', 0, 4);
     } else if (appState.type === 'rank') {
       if (appState.rank === 'E-1') {
         ctx.fillStyle = '#00f5d4';
