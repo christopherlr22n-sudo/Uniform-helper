@@ -1,21 +1,21 @@
-// NJROTC Uniform Regulations, Ranks & Exact Inch Measurements
-const NJROTC_SPECS = {
+// Uniform Helper Measurement Guides, Ranks & Exact Inch Dimensions
+const UNIFORM_SPECS = {
   ranks: [
-    { code: "E-1", title: "E-1 — Cadet Seaman Recruit (No Device)" },
-    { code: "E-2", title: "E-2 — Cadet Seaman Apprentice (2 Bars)", default: true },
-    { code: "E-3", title: "E-3 — Cadet Seaman (3 Bars)" },
-    { code: "E-4", title: "E-4 — Cadet Petty Officer 3rd Class (1 Chevron)" },
-    { code: "E-5", title: "E-5 — Cadet Petty Officer 2nd Class (2 Chevrons)" },
-    { code: "E-6", title: "E-6 — Cadet Petty Officer 1st Class (3 Chevrons)" },
-    { code: "E-7", title: "E-7 — Cadet Chief Petty Officer (Anchor)" },
-    { code: "E-8", title: "E-8 — Cadet Senior Chief Petty Officer (Anchor + 1 Star)" },
-    { code: "E-9", title: "E-9 — Cadet Master Chief Petty Officer (Anchor + 2 Stars)" },
-    { code: "O-1", title: "O-1 — Cadet Ensign (1 Gold Bar)" },
-    { code: "O-2", title: "O-2 — Cadet Lieutenant Junior Grade (2 Gold Bars)" },
-    { code: "O-3", title: "O-3 — Cadet Lieutenant (3 Gold Bars)" },
-    { code: "O-4", title: "O-4 — Cadet Lieutenant Commander (4 Gold Bars)" },
-    { code: "O-5", title: "O-5 — Cadet Commander (5 Gold Bars)" },
-    { code: "O-6", title: "O-6 — Cadet Captain (6 Gold Bars)" }
+    { code: "E-1", title: "E-1 — Seaman Recruit (No Device)" },
+    { code: "E-2", title: "E-2 — Seaman Apprentice (2 Bars)", default: true },
+    { code: "E-3", title: "E-3 — Seaman (3 Bars)" },
+    { code: "E-4", title: "E-4 — Petty Officer 3rd Class (1 Chevron)" },
+    { code: "E-5", title: "E-5 — Petty Officer 2nd Class (2 Chevrons)" },
+    { code: "E-6", title: "E-6 — Petty Officer 1st Class (3 Chevrons)" },
+    { code: "E-7", title: "E-7 — Chief Petty Officer (Anchor)" },
+    { code: "E-8", title: "E-8 — Senior Chief Petty Officer (Anchor + 1 Star)" },
+    { code: "E-9", title: "E-9 — Master Chief Petty Officer (Anchor + 2 Stars)" },
+    { code: "O-1", title: "O-1 — Ensign (1 Gold Bar)" },
+    { code: "O-2", title: "O-2 — Lieutenant Junior Grade (2 Gold Bars)" },
+    { code: "O-3", title: "O-3 — Lieutenant (3 Gold Bars)" },
+    { code: "O-4", title: "O-4 — Lieutenant Commander (4 Gold Bars)" },
+    { code: "O-5", title: "O-5 — Commander (5 Gold Bars)" },
+    { code: "O-6", title: "O-6 — Captain (6 Gold Bars)" }
   ],
 
   items: {
