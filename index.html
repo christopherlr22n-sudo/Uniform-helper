@@ -10,7 +10,7 @@
 
 <header>
   <h1>⚓ UNIFORM HELPER</h1>
-  <span class="badge" id="motionBadge">AUTO-LOCK READY</span>
+  <span class="badge" id="uniformBadge">READY TO SCAN</span>
 </header>
 
 <div class="container">
@@ -43,21 +43,23 @@
     </div>
   </div>
 
-  <!-- Step 2: Live Camera + Scaled Overlay -->
+  <!-- Step 2: Photo-First Camera + Scaled Overlay -->
   <div class="card">
     <div class="viewport-wrap" id="viewport">
       <video id="video" autoplay playsinline muted></video>
+      <canvas id="photoCanvas"></canvas>
       <canvas id="overlay"></canvas>
-      <div class="status-banner" id="statusBanner">ALIGN SEAM TO DASHED GUIDE</div>
+      <div class="status-banner" id="statusBanner">TAP START CAMERA TO BEGIN</div>
     </div>
 
     <div class="controls">
       <button class="btn-primary" id="startCamBtn">📷 Start Camera</button>
-      <button class="btn-secondary" id="snapBtn">❄️ Freeze Photo</button>
-      <button class="btn-secondary" id="resetBtn">↺ Reset Points</button>
+      <button class="btn-primary" id="snapBtn" style="display:none;">📸 Snap Photo</button>
+      <button class="btn-secondary" id="retakeBtn" style="display:none;">🔄 Retake</button>
+      <button class="btn-secondary" id="resetBtn" style="display:none;">↺ Reset Dots</button>
     </div>
-    <p class="hint">
-      <strong>Tip:</strong> Drag the glowing corner dots onto your real collar tip or pocket corners to auto-scale the exact outline. Moving the phone triggers Auto-Relock.
+    <p class="hint" id="hintText">
+      <strong>Step 2:</strong> Start camera, line up the collar or pocket inside the dashed box, and tap <strong>Snap Photo</strong> to generate your scaled outline.
     </p>
   </div>
 
