@@ -1,1 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>NJROTC Uniform Alignment Tool</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
 
+<header>
+  <h1>⚓ NJROTC UNIFORM ALIGN</h1>
+  <span class="badge" id="motionBadge">AUTO-LOCK READY</span>
+</header>
+
+<div class="container">
+  <!-- Step 1: Menu Selection -->
+  <div class="card">
+    <label>1. Tap What You Are Placing</label>
+    <div class="grid-4" id="itemMenu">
+      <button class="item-btn active" data-type="jbar">NJROTC J-Bar</button>
+      <button class="item-btn" data-type="rank">Cadet Rank</button>
+      <button class="item-btn" data-type="ribbons">Ribbon Rack</button>
+      <button class="item-btn" data-type="nametag">Name Tag</button>
+    </div>
+
+    <!-- Rank Sub-menu (Populated by specs.js) -->
+    <div id="rankOptions" class="sub-menu" style="display:none;">
+      <label>Select Cadet Rank (E-1 to O-6)</label>
+      <select id="rankSelect"></select>
+    </div>
+
+    <!-- Ribbon Count Sub-menu -->
+    <div id="ribbonOptions" class="sub-menu" style="display:none;">
+      <label>Number of Ribbons: <strong id="ribbonCountLabel" class="gold-text">3 Ribbons (1 Row)</strong></label>
+      <input type="range" id="ribbonCount" min="1" max="18" value="3" />
+    </div>
+
+    <!-- Side & Placement Instructions -->
+    <div class="instruction-box">
+      <div class="side-pill" id="sidePill">WEARER'S RIGHT COLLAR</div>
+      <p class="instruction-text" id="instructionText"></p>
+    </div>
+  </div>
+
+  <!-- Step 2: Live Camera + Scaled Overlay -->
+  <div class="card">
+    <div class="viewport-wrap" id="viewport">
+      <video id="video" autoplay playsinline muted></video>
+      <canvas id="overlay"></canvas>
+      <div class="status-banner" id="statusBanner">ALIGN SEAM TO DASHED GUIDE</div>
+    </div>
+
+    <div class="controls">
+      <button class="btn-primary" id="startCamBtn">📷 Start Camera</button>
+      <button class="btn-secondary" id="snapBtn">❄️ Freeze Photo</button>
+      <button class="btn-secondary" id="resetBtn">↺ Reset Points</button>
+    </div>
+    <p class="hint">
+      <strong>Tip:</strong> Drag the glowing corner dots onto your real collar tip or pocket corners to auto-scale the exact outline. Moving the phone triggers Auto-Relock.
+    </p>
+  </div>
+</div>
+
+<!-- Load our 3 JS modules in order -->
+<script src="specs.js"></script>
+<script src="camera.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
